@@ -1,0 +1,81 @@
+[
+  {
+    "recordType": "news",
+    "league": "NFL",
+    "sport": "football",
+    "id": "45e91ddc7d90a",
+    "name": "2026 NFL pass rush, run stop, blocking win rate rankings",
+    "description": "Our win rate metrics stack the NFL's top teams and players in run blocking, run stopping, pass protection and pass rushing.",
+    "date": "2026-12-08T17:11:44Z",
+    "lastModified": "2026-12-08T17:11:44Z",
+    "status": "Story",
+    "categories": [
+      "NFL",
+      "news - analytics"
+    ],
+    "imageUrl": "https://a.espncdn.com/photo/2025/0820/r1534399_608x342_16-9.jpg",
+    "homeTeam": "",
+    "homeScore": "",
+    "awayTeam": "",
+    "awayScore": "",
+    "oddsSummary": "",
+    "venue": "",
+    "url": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
+    "scrapedAt": "2026-12-08T17:12:53.624828+00:00"
+  },
+  {
+    "recordType": "news",
+    "league": "NFL",
+    "sport": "football",
+    "id": "0c81a217068b2",
+    "name": "Strength of schedule (SOS): Every team's year-to-date and rest-of-season ratings",
+    "description": "Ranking each team's remaining schedule and how it might impact every position's fantasy performance.",
+    "date": "2026-12-08T17:08:58Z",
+    "lastModified": "2026-12-08T17:08:58Z",
+    "status": "Story",
+    "categories": [
+      "fantasy",
+      "news - fantasy football",
+      "Fantasy NFL",
+      "Mike Clay",
+      "NFL"
+    ],
+    "imageUrl": "https://a.espncdn.com/photo/2026/1006/r1726834_576x324_16-9.jpg",
+    "homeTeam": "",
+    "homeScore": "",
+    "awayTeam": "",
+    "awayScore": "",
+    "oddsSummary": "",
+    "venue": "",
+    "url": "https://www.espn.com/fantasy/football/story/_/id/50117108/fantasy-football-2026-strength-schedule-rest-season",
+    "scrapedAt": "2026-12-08T17:12:53.722704+00:00"
+  },
+  {
+    "recordType": "news",
+    "league": "NFL",
+    "sport": "football",
+    "id": "8675c67c8ffd1",
+    "name": "Cook, Smith-Njigba, Hubbard and more Knockout league pickups for Week 14",
+    "description": "As the number of teams shrink, the number of stars available in Knockout leagues grows. Here are the ones to get.",
+    "date": "2026-12-08T17:04:22Z",
+    "lastModified": "2026-12-08T17:04:22Z",
+    "status": "Story",
+    "categories": [
+      "Fantasy NFL",
+      "fantasy",
+      "NFL",
+      "news - fantasy football",
+      "news - fantasy",
+      "news - nfl"
+    ],
+    "imageUrl": "https://a.espncdn.com/photo/2026/1208/r1757278_576x324_16-9.jpg",
+    "homeTeam": "",
+    "homeScore": "",
+    "awayTeam": "",
+    "awayScore": "",
+    "oddsSummary": "",
+    "venue": "",
+    "url": "https://www.espn.com/fantasy/football/story/_/id/50721413/2026-fantasy-football-knockout-leagues-pickups-week-14",
+    "scrapedAt": "2026-12-08T17:12:53.763018+00:00"
+  }
+]
