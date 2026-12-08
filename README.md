@@ -68,7 +68,7 @@ Real rows from a recent run, with any contact details masked. Full sample: [samp
     "oddsSummary": "",
     "venue": "",
     "url": "https://www.espn.com/nfl/story/_/id/49742016/2026-win-rates-team-player-rankings-pass-rush-run-stop-blocking",
-    "scrapedAt": "2026-12-08T17:12:53.624828+00:00"
+    "scrapedAt": "2026-12-08T17:13:12.856811+00:00"
   }
 ]
 ```
